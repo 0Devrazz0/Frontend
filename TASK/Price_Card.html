@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Price-Card</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        font-family: "Inter";
+      }
+
+      #background {
+        margin: 100px;
+        width: 850px;
+        background-color: #1b0b3b;
+        height: 430px;
+        padding: 20px 35px;
+        display: flex;
+        justify-content: space-between;
+      }
+      #items {
+        width: 235px;
+        height: 390px;
+        padding: 20px;
+        border-radius: 16px;
+        gap: 20px;
+        background-color: #3a2c55;
+      }
+      .top {
+        color: #9075ff;
+        font-size: 13px;
+        margin-bottom: 2px;
+      }
+      #sub {
+        margin-top: 0;
+        color: white;
+        font-size: 11px;
+      }
+      h1 {
+        margin-top: 50px;
+        margin-bottom: 10px;
+        font-size: 19px;
+        color: white;
+      }
+      button {
+        background-color: #8a6dff;
+        color: white;
+        border: none;
+        text-decoration: underline;
+        border-radius: 50px;
+        padding: 7px 16px;
+        margin-top: 20px;
+      }
+      hr {
+        margin-top: 30px;
+        background-color: rgb(71, 65, 65);
+        height: 1px;
+        border: none;
+      }
+      h2 {
+        font-size: 13px;
+        color: white;
+        font-weight: normal;
+      }
+      li::marker {
+        color: black;
+      }
+
+      li {
+        color: white;
+        font-size: 11px;
+        line-height: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="background">
+      <div id="items">
+        <p class="top">FREE</p>
+        <p id="sub">Measure your personal project</p>
+        <h1>Free</h1>
+        <p id="sub">Up to 20 million monthly events</p>
+        <button>Get Started</button>
+        <hr />
+        <h2>Includes:</h2>
+        <ul type="circle">
+          <li>Analytics essentials</li>
+          <li>Templates to get started quickly</li>
+          <li>Access to the largest analytics Slack community</li>
+        </ul>
+      </div>
+      <div id="items">
+        <p class="top">GROWTH</p>
+        <p id="sub">Find product-market fit</p>
+        <h1>From $28/month</h1>
+        <p id="sub">For 10K events, price scales with events</p>
+        <button>Buy Online</button>
+        <hr />
+        <h2>All features in Free,plus:</h2>
+        <ul type="circle">
+          <li>Advanced analytics</li>
+          <li>Unlimited saved reports and cohorts</li>
+          <li>Platform API access</li>
+          <li>Group Analytics & Data Pipelines add-ons</li>
+        </ul>
+      </div>
+      <div id="items">
+        <p class="top">ENTERPRISE</p>
+        <p id="sub">Self-server answers at scale</p>
+        <h1>Let's chat</h1>
+        <p id="sub">Up to 1 trillion monthly events</p>
+        <button>Contact Sales</button>
+        <hr />
+        <h2>All features in Growth,plus:</h2>
+        <ul type="circle">
+          <li>Data Warehouse Ingestion</li>
+          <li>Data governance and controls</li>
+          <li>Automated provisioning and SSO</li>
+          <li>Custom pricing and terms</li>
+          <li>Premium support and services</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

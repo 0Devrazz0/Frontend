@@ -1,0 +1,10 @@
+FLEX:
+display: flex
+justify-content: center, flex-end/start, space-between/around
+align-items: same as above
+align self: for a single item
+flex-direction: row, col, row/col reverse
+flex-wrap: nowrap, wrap, wrapreverse
+flex-flow : combines wrap and direction
+		Eg: flex-flow: row wrap 
+align content : manage space ( center, flex start/end, space-			around/between, stretch)
