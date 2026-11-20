@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NavBar</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        padding: 20px;
+      }
+      nav {
+        font-family: Inter;
+        background-color: #4a99f8;
+        display: flex;
+        padding: 0px 20px;
+        justify-content: space-between;
+        border-radius: 10px;
+        align-items: center;
+      }
+      h1 {
+        color: white;
+        font-size: 22px;
+      }
+      ul {
+        list-style-type: none;
+        display: flex;
+        gap: 15px;
+      }
+      li,
+      a {
+        text-decoration: none;
+        color: white;
+        transition: 0.3s;
+      }
+      a:hover {
+        color: red;
+      }
+      .search {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .search-1 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background-color: white;
+        padding: 5px;
+        border-radius: 5px;
+      }
+      input {
+        border: none;
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <h1>CodingLab</h1>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Products</a></li>
+        <li><a href="">Contact Us</a></li>
+      </ul>
+      <i
+        class="fa-solid fa-magnifying-glass"
+        style="color: rgb(255, 255, 255)"
+      ></i>
+    </nav>
+    <br /><br />
+    <nav>
+      <h1>CodingLab</h1>
+      <div class="search">
+        <div class="search-1">
+          <i class="fa-solid fa-magnifying-glass" style="color: #4a99f8"></i>
+          <input type="text" placeholder="Search here..." />
+        </div>
+        <i class="fa-solid fa-x" style="color: rgb(255, 255, 255)" id="x"></i>
+      </div>
+    </nav>
+  </body>
+</html>
