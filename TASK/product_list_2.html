@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product_List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav>
+      <h1>SHOP.CO</h1>
+
+      <ul>
+        <li>
+          <a href="">
+            Shop
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+        </li>
+        <li><a href="">On Sale</a></li>
+        <li><a href="">New Arrivals</a></li>
+        <li><a href="">Brands</a></li>
+      </ul>
+
+      <div class="search">
+        <div class="search-1">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search for products..." />
+        </div>
+
+        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-regular fa-circle-user"></i>
+      </div>
+    </nav>
+    <div class="container">
+     
+      <div class="breadcrumb"><a href="#">Home</a> &gt; Casual</div>
+
+      <div class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="filter-heading">
+            <h3>Filters</h3>
+            <span>☷</span>
+          </div>
+
+          <!-- Categories -->
+          <div class="filter-section">
+            <ul class="category-list">
+              <li>T-Shirts <span>›</span></li>
+              <li>Shorts <span>›</span></li>
+              <li>Shirts <span>›</span></li>
+              <li>Hoodies <span>›</span></li>
+              <li>Jeans <span>›</span></li>
+            </ul>
+          </div>
+
+          <!-- Price -->
+          <div class="filter-section">
+            <h4>Price</h4>
+            <input type="range" min="50" max="200" />
+            <div class="price-values">
+              <span>$50</span>
+              <span>$200</span>
+            </div>
+          </div>
+
+          <!-- Colors -->
+          <div class="filter-section">
+            <h4>Colors</h4>
+            <div class="colors">
+              <span class="color green"></span>
+              <span class="color red"></span>
+              <span class="color yellow"></span>
+              <span class="color orange"></span>
+              <span class="color cyan"></span>
+              <span class="color blue"></span>
+              <span class="color purple"></span>
+              <span class="color pink"></span>
+              <span class="color black"></span>
+              <span class="color white"></span>
+            </div>
+          </div>
+
+          <!-- Sizes -->
+          <div class="filter-section">
+            <h4>Size</h4>
+            <div class="sizes">
+              <span>XX-Small</span>
+              <span>X-Small</span>
+              <span>Small</span>
+              <span>Medium</span>
+              <span class="active">Large</span>
+              <span>X-Large</span>
+              <span>XX-Large</span>
+              <span>3X-Large</span>
+              <span>4X-Large</span>
+            </div>
+          </div>
+
+          <!-- Dress Style -->
+          <div class="filter-section">
+            <h4>Dress Style</h4>
+            <ul class="category-list">
+              <li>Casual <span>›</span></li>
+              <li>Formal <span>›</span></li>
+              <li>Party <span>›</span></li>
+              <li>Gym <span>›</span></li>
+            </ul>
+          </div>
+
+          <button class="apply-btn">Apply Filter</button>
+        </aside>
+
+        <!-- Products Section -->
+        <main class="products">
+          <div class="products-header">
+            <h2>Casual</h2>
+            <p>Showing 1-10 of 100 Products</p>
+            <p>Sort by: <strong>Most Popular ⌄</strong></p>
+          </div>
+
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+              <img src="images/product1.png" alt="Gradient Graphic T-shirt" />
+              <h4>Gradient Graphic T-shirt</h4>
+              <div class="rating">★★★★★ <small>4.5/5</small></div>
+              <p class="price">$145</p>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+              <img src="images/product2.png" alt="Polo with Tipping Details" />
+              <h4>Polo with Tipping Details</h4>
+              <div class="rating">★★★★☆ <small>4.0/5</small></div>
+              <p class="price">$180</p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+              <img src="images/product3.png" alt="Black Striped T-shirt" />
+              <h4>Black Striped T-shirt</h4>
+              <div class="rating">★★★★★ <small>5.0/5</small></div>
+              <p class="price">
+                $120 <del>$150</del> <span class="discount">-30%</span>
+              </p>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+              <img src="images/product4.png" alt="Skinny Fit Jeans" />
+              <h4>Skinny Fit Jeans</h4>
+              <div class="rating">★★★★☆ <small>3.5/5</small></div>
+              <p class="price">
+                $240 <del>$260</del> <span class="discount">-20%</span>
+              </p>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+              <img src="images/product5.png" alt="Checkered Shirt" />
+              <h4>Checkered Shirt</h4>
+              <div class="rating">★★★★★ <small>4.5/5</small></div>
+              <p class="price">$180</p>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+              <img src="images/product1.png" alt="Sleeve Striped T-shirt" />
+              <h4>Sleeve Striped T-shirt</h4>
+              <div class="rating">★★★★☆ <small>4.0/5</small></div>
+              <p class="price">
+                $130 <del>$160</del> <span class="discount">-30%</span>
+              </p>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+              <img src="images/product2.png" alt="Vertical Striped Shirt" />
+              <h4>Vertical Striped Shirt</h4>
+              <div class="rating">★★★★★ <small>5.0/5</small></div>
+              <p class="price">
+                $212 <del>$232</del> <span class="discount">-20%</span>
+              </p>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+              <img src="images/product3.png" alt="Courage Graphic T-shirt" />
+              <h4>Courage Graphic T-shirt</h4>
+              <div class="rating">★★★★☆ <small>4.0/5</small></div>
+              <p class="price">$145</p>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card">
+              <img src="images/product4.png" alt="Loose Fit Bermuda Shorts" />
+              <h4>Loose Fit Bermuda Shorts</h4>
+              <div class="rating">★★★★☆ <small>3.5/5</small></div>
+              <p class="price">$80</p>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination">
+            <button>← Previous</button>
+            <div class="pages">
+              <span class="selected">1</span>
+              <span>2</span>
+              <span>3</span>
+              <span>...</span>
+              <span>8</span>
+              <span>9</span>
+              <span>10</span>
+            </div>
+            <button>Next →</button>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

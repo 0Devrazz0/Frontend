@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 2px solid red;
+        border-collapse: collapse;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <th>Header</th>
+        <th>Header</th>
+        <th>Header</th>
+        <th>Header</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="5">Spanrows</td>
+          <td colspan="3" align="center">SpanColumns</td>
+        </tr>
+        <tr>
+          <td colspan="2">Colspan</td>
+          <td rowspan="4">RowSpan</td>
+        </tr>
+        <tr>
+          <td rowspan="3">Row</td>
+          <td>Col</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Row</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

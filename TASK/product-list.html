@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product List</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .container {
+        display: flex;
+        justify-content: center;
+        row-gap: 50px;
+        column-gap: 100px;
+        flex-wrap: wrap;
+        font-family: "Inter";
+      }
+      h3 {
+        margin-bottom: 5px;
+      }
+      .rating {
+        color: #ffc633;
+        font-size: 25px;
+        margin-bottom: 2px;
+      }
+      .rating small {
+        color: black;
+        font-size: small;
+        align-items: center;
+      }
+      .price {
+        margin-top: 2px;
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        gap: 10px;
+      }
+      .price del {
+        color: gray;
+      }
+      .discount {
+        background-color: #ffebeb;
+        padding: 5px 15px;
+        border-radius: 50px;
+        color: red;
+        font-size: 15px;
+        font-weight: normal;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <img src="images/product1.png" alt="First" />
+        <h3>Gradient Graphic T-shirt</h3>
+        <div class="rating">★★★⯨ <small>3.5/5</small></div>
+        <p class="price">$145</p>
+      </div>
+      <div class="card">
+        <img src="images/product2.png" alt="Second" />
+        <h3>Polo with Tipping Details</h3>
+        <div class="rating">★★★★⯨ <small>4.5/5</small></div>
+        <p class="price">$180</p>
+      </div>
+      <div class="card">
+        <img src="images/product3.png" alt="Third" />
+        <h3>Black Striped T-shirt</h3>
+        <div class="rating">★★★★★ <small>5.0/5</small></div>
+        <p class="price">
+          $120 <del>$150</del> <span class="discount">-30%</span>
+        </p>
+      </div>
+      <div class="card">
+        <img src="images/product4.png" alt="Fourth" />
+        <h3>Skiny Fit Jeans</h3>
+        <div class="rating">★★★⯨ <small>3.5/5</small></div>
+        <p class="price">
+          $240 <del>$260</del> <span class="discount">-20%</span>
+        </p>
+      </div>
+      <div class="card">
+        <img src="images/product5.png" alt="Fifth" />
+        <h3>Checkered Shirt</h3>
+        <div class="rating">★★★★⯨ <small>4.5/5</small></div>
+        <p class="price">$180</p>
+      </div>
+      <div class="card">
+        <img src="images/product6.png" alt="Sixth" />
+        <h3>Sleeve Striped T-shirt</h3>
+        <div class="rating">★★★★⯨ <small>4.5/5</small></div>
+        <p class="price">
+          $130 <del>$160</del> <span class="discount">-30%</span>
+        </p>
+      </div>
+      <div class="card">
+        <img src="images/product7.png" alt="Seventh" />
+        <h3>Vertical Striped T-shirt</h3>
+        <div class="rating">★★★★★ <small>5.0/5</small></div>
+        <p class="price">
+          $212 <del>$232</del> <span class="discount">-20%</span>
+        </p>
+      </div>
+      <div class="card">
+        <img src="images/product8.png" alt="Eight" />
+        <h3>Courage Graphic T-shirt</h3>
+        <div class="rating">★★★★ <small>4.0/5</small></div>
+        <p class="price">$145</p>
+      </div>
+      <div class="card">
+        <img src="images/product9.png" alt="Night" />
+        <h3>Loose Fit Bermuda Shorts</h3>
+        <div class="rating">★★★ <small>3.5/5</small></div>
+        <p class="price">$80</p>
+      </div>
+    </div>
+  </body>
+</html>
