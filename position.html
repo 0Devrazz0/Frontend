@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: 5px solid;
+        }
+        .minibox{
+            border: 2px solid red;
+            height: 250px;
+            width: 250px;
+            font-size: 2rem;
+            text-align: center;
+            align-content: center;
+        }
+        #Static{
+            margin-top: 150px;
+            position: static;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="minibox" id="Static">Static</div>
+        <div class="minibox" id="absolute">absolute</div>
+        <div class="minibox" id="relative">relative</div>
+        <div class="minibox" id="fixed">fixed</div>
+        <div class="minibox" id="sticky">sticky</div>
+    </div>
+</body>
+</html>

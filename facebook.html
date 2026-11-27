@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      nav {
+        display: flex;
+        font-size: 50px;
+        height: 70px;
+        padding: 10px;
+        justify-content: space-between;
+      }
+      .start {
+        display: flex;
+      }
+      .search {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        background-color: #f0f2f5;
+        padding: 0px 30px;
+        border-radius: 50px;
+      }
+      input {
+        border: none;
+        background-color: #f0f2f5;
+        width: 200px;
+      }
+      .icons {
+        display: flex;
+        align-items: center;
+        font-size: 25px;
+        gap: 50px;
+      }
+      .icons a {
+        color: black;
+        text-decoration: none;
+        border-bottom: 3px solid transparent;
+        transition: 0.2s ease;
+      }
+
+      .icons a:hover {
+        color: #1877f2;
+      }
+      .icons a.active {
+        color: #1877f2;
+        border-bottom: 3px solid #1877f2;
+      }
+      .end-icons {
+        display: flex;
+        align-items: center;
+        font-size: 25px;
+        gap: 5px;
+      }
+
+      .end-icons i {
+        display: flex;
+        width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        background-color: #f0f2f5;
+        border-radius: 50%;
+      }
+      .content {
+        display: flex;
+        height: calc(100vh - 70px);
+        background-color: #f0f2f5;
+      }
+      .left {
+        margin: 15px 20px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        overflow-y: auto;
+      }
+       #circle {
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        background-color: aquamarine;
+      }
+
+      .list {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+      .right {
+        flex: 1;
+      }
+      .main {
+        margin: 15px 100px;
+        flex: 2;
+      }
+     .main .top{
+      background-color: white;
+      
+     }
+      
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="start">
+        <i class="fa-brands fa-facebook" style="color: rgb(21, 139, 233)"></i>
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass" style="color: #000000"></i>
+          <input type="text" placeholder="Search Facebook" />
+        </div>
+      </div>
+      <div class="icons">
+        <a href=""
+          ><i class="fa-solid fa-house" style="color: rgb(0, 0, 0)"></i
+        ></a>
+        <a href=""
+          ><i class="fa-brands fa-youtube" style="color: rgb(0, 0, 0)"></i
+        ></a>
+        <a href="">
+          <i class="fa-solid fa-store" style="color: #000000"></i>
+        </a>
+        <a href="">
+          <i class="fa-solid fa-users-line" style="color: rgb(0, 0, 0)"></i>
+        </a>
+        <a href=""
+          ><i class="fa-solid fa-gamepad" style="color: rgb(0, 0, 0)"></i>
+        </a>
+      </div>
+      <div class="end-icons">
+        <i class="fa-solid fa-table-cells" style="color: rgb(0, 0, 0)"></i>
+        <i
+          class="fa-brands fa-facebook-messenger"
+          style="color: rgb(0, 0, 0)"
+        ></i>
+        <i class="fa-solid fa-bell" style="color: rgb(0, 0, 0)"></i>
+        <i class="fa-solid fa-circle-user" style="color: rgb(0, 0, 0)"></i>
+      </div>
+    </nav>
+    <div class="content">
+      <div class="left">
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <hr />
+        <h1 style="color: gray">Your Shortcuts</h1>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+        <div class="list">
+          <div id="circle"></div>
+          <h3>abc</h3>
+        </div>
+      </div>
+      <div class="main">
+  <div class="top">
+       <div class="start">
+        <i class="fa-brands fa-facebook" style="color: rgb(21, 139, 233)"></i>
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass" style="color: #000000"></i>
+          <input type="text" placeholder="Search Facebook" />
+        </div>
+        </div>
+    </div>
+      </div>
+      <div class="right"></div>
+  </body>
+</html>
