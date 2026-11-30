@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #fff;
+  padding: 20px 0;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  list-style: none;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.one {
+  border: 1px solid rgb(106, 103, 103);
+  height: 300px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.one img {
+  width: 150px;
+}
+.one #text {
+  font-size: 25px;
+}
+.one #price {
+  font-size: 20px;
+  color: #4acb18;
+}
+.one #discount {
+  font-size: 15px;
+  text-decoration: line-through;
+  color: grey;
+}
+.one .icons {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.one .total {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+aside{
+    width: 20%;
+}
+
+.fruit-grid{
+    width: 80%;
+    display: flex;
+    gap: 50px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
