@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+nav {
+  display: flex;
+  font-size: 50px;
+  height: 70px;
+  padding: 0 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.start {
+  display: flex;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  background-color: #f0f2f5;
+  padding: 0px 30px;
+  border-radius: 50px;
+}
+input {
+  border: none;
+  background-color: #f0f2f5;
+  width: 200px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  font-size: 25px;
+  gap: 80px;
+}
+
+.icons a {
+  color: black;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.icons a:hover,
+.icons a:hover i {
+  color: #1877f2 !important;
+  cursor: pointer;
+}
+.end-icons {
+  display: flex;
+  align-items: center;
+  font-size: 25px;
+  gap: 5px;
+}
+
+.end-icons i {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f2f5;
+  border-radius: 50%;
+}
+.content {
+  display: flex;
+  height: calc(100vh - 70px);
+  background-color: #f0f2f5;
+}
+.left {
+  margin: 15px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+#circle {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-color: aquamarine;
+}
+
+.list {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.right {
+  flex: 1;
+  margin: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  margin: 15px 20px;
+  flex: 2;
+  min-width: none;
+  overflow-y: auto;
+  scrollbar-width: none;
+  gap: 15px;
+  align-items: center;
+}
+
+.feed {
+  width: min(500px,100%);
+  display: flex;
+  justify-content: center;
+}
+
+.single-post {
+  background-color: white;
+  width: 100%;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 1px 3px gray;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  background-color: rgb(8, 118, 81);
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-info h3 {
+  font-size: 16px;
+}
+
+.user-info p {
+  font-size: 13px;
+  color: gray;
+  margin-top: 3px;
+}
+
+.post-header > i {
+  font-size: 20px;
+  color: gray;
+}
+
+.post-text {
+  margin: 15px 0;
+}
+
+.post-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.post-stats {
+  display: flex;
+  justify-content: space-between;
+  color: gray;
+  font-size: 14px;
+  padding: 12px 0;
+}
+
+.post-stats i {
+  color: #1877f2;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 12px;
+  color: gray;
+  font-weight: bold;
+}
+
+.post-actions div {
+  cursor: pointer;
+}
+
+.post-actions i {
+  margin-right: 5px;
+}
+
+.post-actions div:hover {
+  color: #1877f2;
+}
+
+.stories {
+  width: min(550px,100%);
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+  overflow-x: auto;
+  cursor: pointer;
+}
+.story {
+  width: 110px;
+  height: 190px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.story img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#create {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#create img {
+  height: 70%;
+}
+
+#create span {
+  background: #1877f2;
+  color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid white;
+  font-size: 20px;
+}
+#create p {
+  color: black;
+}
+.story p {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.between {
+  width: min(550px,100%);
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+  background-color: white;
+}
+
+.between img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.bet-search {
+  display: flex;
+  gap: 10px;
+}
+.between input {
+  border: none;
+  background-color: #f0f2f5;
+  width: 450px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 20px;
+}
+.between hr {
+  border: none;
+  border-top: 1px solid #ddd;
+}
+.bet-end {
+  display: flex;
+  justify-content: space-between;
+}
