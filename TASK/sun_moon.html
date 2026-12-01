@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shadow</title>
+    <style>
+      .container {
+        display: flex;
+        padding: 100px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        color: #fe7b04;
+      }
+      span {
+        color: #5c5b5b;
+      }
+      .sun {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background-color: #fe7b04;
+        box-shadow: 0px 0px 20px 15px #fe7b04;
+        transition-property: all;
+        transition-duration: 3s;
+        /* transition-delay: 2s; */
+      }
+      .sun:hover {
+        box-shadow: -30px 0px 0px 10px #5c5b5b;
+        background-color: white;
+        cursor: pointer;
+        transition-property: all;
+        transition-duration: 2s;
+        /* transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>SUN & <span>MOON</span></h1>
+      <div class="sun"></div>
+    </div>
+  </body>
+</html>
