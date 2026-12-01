@@ -7,13 +7,60 @@
 body {
   font-family: Georgia, serif;
 }
+.top {
+  background-color: #262626;
+  display: flex;
+  color: white;
+  height: 50px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  font-size: 20px;
+  position: sticky;
+  top: 0px;
+}
+
+.top #left {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.top img {
+  height: 20px;
+}
+
+.top span {
+  font-weight: bold;
+}
+.top button {
+  padding: 8px 20px;
+  border-radius: 5px;
+  background-color: #4acb18;
+  border: none;
+  color: white;
+  font-weight: bold;
+}
 
 .navbar {
   width: 100%;
   background-color: #fff;
-  padding: 20px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 1px 3px gray;
+  position: sticky;
+  top: 60px;
 }
-
+.navbar img {
+  width: 60px;
+}
+.navbar #cart {
+  display: flex;
+  border: 1px solid #e5e5e5;
+  padding: 10px;
+  border-radius: 30px;
+}
 .navbar ul {
   display: flex;
   justify-content: center;
@@ -25,23 +72,131 @@ body {
 .navbar ul li a {
   text-decoration: none;
   color: #000;
-  font-size: 18px;
+  font-size: 15px;
   font-weight: bold;
 }
 
+aside {
+  margin: 20px 50px;
+}
+aside .search {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px solid #e5e5e5;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+aside input {
+  border: none;
+  font-size: 14px;
+}
+
+aside h1 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+aside #slide {
+  width: 100%;
+  accent-color: #4acb18;
+  margin-bottom: 20px;
+}
+
+aside #slider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+aside button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: #4acb18;
+  color: white;
+  font-weight: bold;
+}
+
+.tags button {
+  background-color: #fafcfc;
+  color: gray;
+}
+
+.tags button:hover {
+  background-color: #4acb18;
+  color: white;
+}
+#slider span {
+  color: #bab9b9;
+}
+
+aside .pc {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+aside .pc span {
+  color: #4acb18;
+}
+
+aside hr {
+  border: 1px dotted #bab9b9;
+}
+
+aside .new {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+aside .lr {
+  font-size: 25px;
+}
+
+aside .single {
+  display: flex;
+  justify-content: space-around;
+}
+
+aside .details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+aside .details #price {
+  font-size: 18px;
+  color: #4acb18;
+}
+
+aside .newfruits {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+}
+
+aside .newfruits hr {
+  border: 1px solid #bab9b9ba;
+}
+
 .one {
-  border: 1px solid rgb(106, 103, 103);
-  height: 300px;
-  width: 200px;
+  border: 1px solid #e5e5e5;
+  height: 400px;
+  width: 250px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: space-around;
   gap: 10px;
   margin: 20px;
 }
 
 .one img {
-  width: 150px;
+  width: 90%;
 }
 .one #text {
   font-size: 25px;
@@ -55,10 +210,13 @@ body {
   text-decoration: line-through;
   color: grey;
 }
+
 .one .icons {
   display: flex;
   gap: 20px;
   margin-top: 10px;
+  font-size: 25px;
+  margin-bottom: 20px;
 }
 
 .one .total {
@@ -67,18 +225,40 @@ body {
   align-items: baseline;
 }
 
-.main{
-    display: flex;
-    justify-content: space-between;
+.main {
+  display: flex;
+  justify-content: space-between;
 }
-aside{
-    width: 20%;
+aside {
+  width: 25%;
 }
 
-.fruit-grid{
-    width: 80%;
-    display: flex;
-    gap: 50px;
-    justify-content: space-around;
-    flex-wrap: wrap;
+.fruit-grid {
+  width: 75%;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 100px;
+}
+
+footer {
+  width: 100%;
+  height: 70px;
+}
+
+footer .foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  margin-left: 50px;
+}
+
+footer .payments {
+  margin-right: 50px;
 }
