@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shadow</title>
+    <style>
+      .container {
+        display: flex;
+        gap: 50px;
+        flex-wrap: wrap;
+        padding: 100px;
+      }
+      .shadow {
+        width: 50px;
+        height: 50px;
+        text-align: center;
+        align-content: center;
+        padding: 80px;
+        font-size: 30px;
+      }
+      #W25 {
+        box-shadow: inset 3px 20px 20px 19px #8080809e;
+      }
+
+      #W26 {
+        box-shadow: 0px 14px 24px 12px #8080809e;
+      }
+
+      #W29 {
+        box-shadow: inset -1px 1px 15px 0px #8080809e;
+      }
+
+      #W30 {
+        box-shadow: 0px 1px 20px 0px #8080809e;
+      }
+      .sun {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background-color: #fe7b04;
+        box-shadow: 0px 0px 20px 15px #fe7b04;
+        transition-property: all;
+        transition-duration: 3s;
+        /* transition-delay: 2s; */
+      }
+      .sun:hover {
+        box-shadow: -30px 0px 0px 10px #5c5b5b;
+        background-color: white;
+        cursor: pointer;
+        transition-property: all;
+        transition-duration: 2s;
+        /* transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="shadow" id="W25">Shadow Box</div>
+      <div class="shadow" id="W26">Shadow Box</div>
+      <div class="shadow" id="W29">Shadow Box</div>
+      <div class="shadow" id="W30">Shadow Box</div>
+      <div class="sun"></div>
+      <div class="moon"></div>
+    </div>
+  </body>
+</html>
