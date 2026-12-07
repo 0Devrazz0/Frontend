@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
+    <style>
+      .box {
+        height: 100px;
+        width: 100px;
+        background-color: brown;
+        animation-name: box;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-timing-function: ease-in-out;
+        /* animation-delay: 3s; */
+      }
+      .box:hover {
+        margin: 100px 200px;
+      }
+      @keyframes box {
+        0% {
+          margin-left: 0;
+          background-color: yellow;
+        }
+        25% {
+          background-color: greenyellow;
+          margin-left: 500px;
+          margin-top: 0;
+        }
+        50% {
+          margin-top: 300px;
+          margin-left: 500px;
+          background-color: red;
+        }
+        75% {
+          margin-left: 0;
+          margin-top: 300px;
+          background-color: rgb(233, 37, 187);
+        }
+        100% {
+          margin-top: 0;
+          margin-left: 0;
+          background-color: blue;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>
