@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <style>
+      * {
+        border: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Courier New", Courier, monospace;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        height: 600px;
+        width: 400px;
+        background-color: #e9e9e9;
+        align-items: center;
+        border-radius: 10px;
+        /* border: 3px solid red; */
+        margin-left: 35%;
+        margin-top: 10%;
+        padding: 30px;
+        box-shadow:
+          inset 0px -8px 4px 0px #b8b4b4,
+          inset 0px 6px 0 0 #ffffff;
+      }
+      .screen {
+        width: 100%;
+        height: 120px;
+        padding: 10px 20px;
+        border-radius: 30px;
+        /* border: 2px solid green; */
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        box-shadow:
+          inset 9px 7px 4px 0px #b8b4b4,
+          inset -4px -6px 0 0 #ffffff;
+      }
+
+      .screen span {
+        font-size: 30px;
+        font-weight: bold;
+      }
+      .buttons {
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 30px;
+        width: 100%;
+        height: calc(100% - 120px);
+        /* border: 2px solid yellow; */
+      }
+      .one {
+        display: flex;
+        height: 50px;
+        width: 50px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        border-radius: 50%;
+        font-weight: bold;
+        font-size: 20px;
+        box-shadow: 0px 0px 14px 1px #a7a4a4;
+      }
+      #orange {
+        color: rgb(241, 185, 64);
+      }
+
+      #zero {
+        box-shadow: inset 0 0 20px 6px #a7a4a4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="screen">
+        <p>100*</p>
+        <span>50</span>
+      </div>
+      <div class="buttons">
+        <div class="one" id="orange">C</div>
+        <div class="one" id="orange">del</div>
+        <div class="one" id="orange">%</div>
+        <div class="one" id="orange">/</div>
+        <div class="one" id="number">7</div>
+        <div class="one" id="number">8</div>
+        <div class="one" id="number">9</div>
+        <div class="one" id="orange">x</div>
+        <div id="number" class="one">4</div>
+        <div id="number" class="one">5</div>
+        <div id="number" class="one">6</div>
+        <div id="orange" class="one">-</div>
+        <div id="number" class="one">1</div>
+        <div id="number" class="one">2</div>
+        <div id="number" class="one">3</div>
+        <div id="orange" class="one">+</div>
+        <div id="orange" class="one">.</div>
+        <div id="zero" class="one">0</div>
+        <div id="number" class="one">-</div>
+        <div id="orange" class="one">=</div>
+      </div>
+    </div>
+  </body>
+</html>
