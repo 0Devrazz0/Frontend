@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pexels</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        color: #171717;
+        background-color: white;
+        overflow-x: hidden;
+      }
+
+      nav {
+        height: 65px;
+        padding: 0 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: white;
+        box-shadow: 0 3px 6px -2px rgba(0, 0, 0, 0.15);
+      }
+
+      nav p {
+        font-family: "Dancing Script";
+        font-size: 40px;
+        font-weight: bold;
+      }
+
+      nav div {
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      nav h3 {
+        font-weight: normal;
+        font-size: 16px;
+      }
+
+      .other-buttons {
+        padding: 10px;
+        border: none;
+        background-color: white;
+        font-size: 16px;
+        font-family: "Inter";
+        cursor: pointer;
+      }
+
+      #join {
+        color: white;
+        background-color: black;
+        border-radius: 10px;
+        padding: 11px 18px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .nav2 {
+        margin: 10px auto 25px;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      #home {
+        background-color: black;
+        color: white;
+        border: none;
+        padding: 14px 26px;
+        border-radius: 30px;
+        font-size: 18px;
+        font-weight: bold;
+        font-family: "Inter";
+        cursor: pointer;
+      }
+
+      .nav2 .other-buttons {
+        font-size: 18px;
+        white-space: nowrap;
+      }
+
+      #free {
+        color: #6262c9;
+        background-color: #dadafe;
+        border-radius: 20px;
+        border: none;
+        font-weight: bold;
+        font-size: 11px;
+        padding: 7px 15px;
+      }
+
+      .main-content {
+        padding: 0 38px;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+      }
+
+      .section-header h2 {
+        font-size: 28px;
+        font-weight: 500;
+      }
+
+      .trending-btn {
+        padding: 15px 25px;
+        border: 1px solid #e9e9e9;
+        background: white;
+        border-radius: 15px;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        cursor: pointer;
+      }
+
+      .category-section {
+        border: 1px solid #e9e9e9;
+        border-radius: 24px;
+        padding: 18px 20px;
+        overflow: hidden;
+        min-width: 0;
+      }
+
+      .section-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+
+      .section-title h3 {
+        font-size: 18px;
+        font-weight: 600;
+      }
+
+      .see-more {
+        color: #999;
+        font-size: 16px;
+        white-space: nowrap;
+      }
+
+      .categories {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+
+      .categories::-webkit-scrollbar {
+        display: none;
+      }
+
+      .category {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 4px 12px 4px 5px;
+        border: 1px solid #e9e9e9;
+        border-radius: 40px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-size: 16px;
+      }
+
+      .category img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .count {
+        color: #999;
+        font-size: 12px;
+      }
+
+      .trending-section {
+        margin-bottom: 30px;
+      }
+
+      .bottom-sections {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 30px;
+      }
+
+      .bottom-sections .category-section {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .photo-gallery {
+        display: flex;
+        align-items: flex-start;
+        gap: 30px;
+        margin-top: 30px;
+        margin-bottom: 50px;
+      }
+
+      .gallery-column {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 26px;
+        min-width: 0;
+      }
+
+      .photo-card {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+
+      .photo-card img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+
+      .photo-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.25),
+          transparent 35%,
+          transparent 65%,
+          rgba(0, 0, 0, 0.2)
+        );
+        opacity: 0;
+        transition: opacity 0.25s ease;
+        pointer-events: none;
+      }
+
+      .photo-card:hover::after {
+        opacity: 1;
+      }
+
+      .photo-card:hover img {
+        transform: scale(1.02);
+      }
+
+      .photo-actions {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        right: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        opacity: 0;
+        transition: opacity 0.25s ease;
+        z-index: 2;
+      }
+
+      .photo-card:hover .photo-actions {
+        opacity: 1;
+      }
+
+      .photo-actions button {
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        border-radius: 8px;
+        padding: 10px 12px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      .photo-actions button:hover {
+        background: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <p>pexels</p>
+
+      <div>
+        <h3>
+          Explore
+          <i
+            class="fa-solid fa-angle-down fa-2xs"
+            style="color: rgb(179, 182, 188)"
+          ></i>
+        </h3>
+
+        <button class="other-buttons">License</button>
+
+        <i class="fa-solid fa-ellipsis"></i>
+
+        <button id="join">Join</button>
+      </div>
+    </nav>
+
+    <div class="nav2">
+      <button id="home">Home</button>
+
+      <button class="other-buttons">Videos</button>
+
+      <button class="other-buttons">Leaderboard</button>
+
+      <button class="other-buttons">Challenges</button>
+
+      <button class="other-buttons">Winners Wall</button>
+
+      <button class="other-buttons">Photography Series</button>
+
+      <button id="free">FREE</button>
+    </div>
+
+    <main class="main-content">
+      <div class="section-header">
+        <h2>Free Stock Photos</h2>
+
+        <button class="trending-btn">
+          Trending
+          <i class="fa-solid fa-angle-down fa-xs"></i>
+        </button>
+      </div>
+
+      <section class="category-section trending-section">
+        <div class="section-title">
+          <h3>Trending in 🇺🇸 United States</h3>
+
+          <span class="see-more"> Around the world　› </span>
+        </div>
+
+        <div class="categories">
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1418985991508-e47386d96a71?w=100"
+              alt=""
+            />
+            <span>Christmas Landscape</span>
+            <span class="count">1M</span>
+          </div>
+
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?w=100"
+              alt=""
+            />
+            <span>New Year's Eve</span>
+          </div>
+
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=100"
+              alt=""
+            />
+            <span>Hanukkah</span>
+          </div>
+
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?w=100"
+              alt=""
+            />
+            <span>Winter Wonderland</span>
+          </div>
+
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=100"
+              alt=""
+            />
+            <span>Vintage Christmas</span>
+          </div>
+
+          <div class="category">
+            <img
+              src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=100"
+              alt=""
+            />
+            <span>Nativity</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-sections">
+        <section class="category-section">
+          <div class="section-title">
+            <h3>Popular</h3>
+
+            <span class="see-more"> See more　› </span>
+          </div>
+
+          <div class="categories">
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=100"
+                alt=""
+              />
+              <span>Wallpaper</span>
+              <span class="count">69K</span>
+            </div>
+
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=100"
+                alt=""
+              />
+              <span>Background</span>
+              <span class="count">583K</span>
+            </div>
+
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=100"
+                alt=""
+              />
+              <span>Flowers</span>
+              <span class="count">318K</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="category-section">
+          <div class="section-title">
+            <h3>Trending</h3>
+
+            <span class="see-more"> See more　› </span>
+          </div>
+
+          <div class="categories">
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=100"
+                alt=""
+              />
+              <span>December</span>
+              <span class="count">12K</span>
+            </div>
+
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=100"
+                alt=""
+              />
+              <span>Christmas</span>
+              <span class="count">39K</span>
+            </div>
+
+            <div class="category">
+              <img
+                src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=100"
+                alt=""
+              />
+              <span>Merry Christmas</span>
+              <span class="count">4K</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="photo-gallery">
+        <div class="gallery-column">
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800"
+              alt="Flowers"
+            />
+            <div class="photo-actions">
+              <button>Add Text <i class="fa-solid fa-angle-down"></i></button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800"
+              alt="Sunrise"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+              alt="Landscape"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800"
+              alt="Mountain lake"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800"
+              alt="Green forest"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-column">
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800"
+              alt="Forest"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+              alt="Lake"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800"
+              alt="Ocean"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800"
+              alt="Nature"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
+              alt="Wildlife"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-column">
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
+              alt="Wildlife"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+              alt="Beach"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800"
+              alt="Sunset"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800"
+              alt="Green forest"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800"
+              alt="Desert"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-column">
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800"
+              alt="Cat"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1563114773-84221bd62daa?w=800"
+              alt="Watermelon"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800"
+              alt="Desert"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800"
+              alt="Night sky"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+              alt="Landscape"
+            />
+            <div class="photo-actions">
+              <button>Add Text</button>
+              <button><i class="fa-regular fa-bookmark"></i></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
