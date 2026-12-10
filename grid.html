@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GRID</title>
+    <style>
+      .parent {
+        border: 2px solid;
+        display: grid;
+        /* gap: 10px; */
+        /*grid-template-columns: auto auto auto; */
+        grid-template-columns: 100px 100px 100px;
+        /* grid-template-columns: 1fr 2fr 1fr; */
+        /* grid-template-columns: repeat(8,1fr); */
+        grid-template-rows: 100px auto auto;
+        /* padding: 20px; */
+        height: 300px;
+        /* justify-content: center;
+        align-items: center;
+        justify-items: center; */
+      }
+      .child {
+        border: 2px solid red;
+        height: 50px;
+        width: 50px;
+        text-align: center;
+        align-content: center;
+        font-size: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child" id="child1">1</div>
+      <div class="child" id="child2">2</div>
+      <div class="child" id="child3">3</div>
+      <div class="child" id="child4">4</div>
+      <div class="child" id="child5">5</div>
+      <div class="child" id="child6">6</div>
+      <div class="child" id="child7">7</div>
+      <div class="child" id="child8">8</div>
+    </div>
+  </body>
+</html>
