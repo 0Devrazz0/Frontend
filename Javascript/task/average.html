@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const student = [
+        { name: "Ram", marks: 75 },
+        { name: "Shyam", marks: 90 },
+        { name: "Hari", marks: 60 },
+        { name: "Sita", marks: 85 },
+        { name: "Gita", marks: 40 },
+      ];
+      let total = 0;
+      for (i = 0; i < 5; i++) {
+        total = total + student[i].marks;
+      }
+      let avg = total / 5;
+      document.write(avg);
+      document.write("<br><br>");
+      for (i = 0; i < 5; i++) {
+        if (student[i].marks > avg) {
+          document.write(student[i].name);
+          document.write("<br>");
+        }
+      }
+
+      document.write("<br><br>");
+      //   TASK 2 : Sort
+      const products = [
+        { name: "Laptop", price: 80000 },
+        { name: "Mouse", price: 1000 },
+        { name: "Keyboard", price: 2500 },
+        { name: "Monitor", price: 20000 },
+      ];
+      document.write(JSON.stringify(products));
+      document.write("<br><br>");
+      let temp = null;
+      for (i = 0; i < 4; i++) {
+        for (j = i + 1; j < 4; j++) {
+          if (products[i].price > products[j].price) {
+            temp = products[j];
+            products[j] = products[i];
+            products[i] = temp;
+          }
+        }
+      }
+      document.write(JSON.stringify(products));
+      document.write("<br>");
+
+      //   TASK 3:
+      sales = [
+        { product: "Laptop", quantity: 2, price: 80000 },
+        { product: "Mouse", quantity: 5, price: 1000 },
+        { product: "Laptop", quantity: 1, price: 80000 },
+        { product: "Keyboard", quantity: 3, price: 2500 },
+      ];
+      let totl = [];
+      for (i = 0; i < sales.length; i++) {
+        totl[i] = sales[i].quantity * sales[i].price;
+        document.write("<br>" + sales[i].product + ":" + totl[i] + "<br>");
+      }
+
+      //   TASK 4: Group by grade
+      const students = [
+        { name: "Ram", grade: "A" },
+        { name: "Shyam", grade: "B" },
+        { name: "Hari", grade: "A" },
+        { name: "Sita", grade: "C" },
+        { name: "Gita", grade: "B" },
+      ];
+
+      let grouped = {};
+
+      for (let i = 0; i < students.length; i++) {
+        let grade = students[i].grade;
+
+        if (grouped[grade] == undefined) {
+          grouped[grade] = [];
+        }
+
+        grouped[grade].push(students[i].name);
+      }
+
+      document.write("<br><br>" + JSON.stringify(grouped) + "<br><br>");
+
+      // TASK 5
+      const employees = [
+        { name: "Ram", department: "IT", salary: 50000 },
+        { name: "Shyam", department: "HR", salary: 40000 },
+        { name: "Hari", department: "IT", salary: 80000 },
+        { name: "Sita", department: "HR", salary: 60000 },
+        { name: "Gita", department: "Sales", salary: 45000 },
+      ];
+
+      let highestPaid = {};
+
+      for (let i = 0; i < employees.length; i++) {
+        let dept = employees[i].department;
+
+        if (highestPaid[dept] == undefined) {
+          highestPaid[dept] = employees[i];
+        } else if (employees[i].salary > highestPaid[dept].salary) {
+          highestPaid[dept] = employees[i];
+        }
+      }
+
+      document.write("<pre>" + JSON.stringify(highestPaid, null, 2) + "</pre>");
+    </script>
+  </body>
+</html>
